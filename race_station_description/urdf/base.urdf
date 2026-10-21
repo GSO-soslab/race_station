@@ -89,7 +89,8 @@
     <!-- 1 x tag36h11 (27.5 cm total, 22 cm black region) -->
     <link name="apriltag36h11_054"/>
     <joint name="apriltag36h11_054_joint" type="fixed">
-        <origin xyz="-0.81 -0.16 -0.21" rpy="-1.5707963 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-10-21 (was -0.81 -0.16 -0.21, the SCN value). -->
+        <origin xyz="-0.815 -0.165 -0.2" rpy="-1.5707963 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_054"/>
     </joint>
@@ -98,7 +99,8 @@
     <link name="apriltag36h11_146"/>
     <joint name="apriltag36h11_146_joint" type="fixed">
         <!-- <origin xyz="0.430 0.0 0.405" rpy="0.0 1.5707963 0.0"/> -->
-        <origin xyz="0.430 0.0 0.405" rpy="-1.5707963 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-10-21 (was 0.430 0.0 0.405, the SCN value). -->
+        <origin xyz="0.455 0.0 0.34" rpy="-1.5707963 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_146"/>
     </joint>
