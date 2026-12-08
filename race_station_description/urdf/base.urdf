@@ -89,8 +89,10 @@
     <!-- 1 x tag36h11 (27.5 cm total, 22 cm black region) -->
     <link name="apriltag36h11_054"/>
     <joint name="apriltag36h11_054_joint" type="fixed">
-        <!-- Measured on the tank station 2026-10-21 (was -0.81 -0.16 -0.21, the SCN value). -->
-        <origin xyz="-0.815 -0.165 -0.2" rpy="-1.5707963 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-12-08 in dock_point (x forward, y left, z up): -0.815 -0.16 -0.2.
+             x set 3.5 cm further aft: the 2026-10-22 tank bags (fused factor graph) put the tag at x -0.846..-0.852
+             in both runs. Was -0.815 -0.165 -0.2 (2026-10-21). -->
+        <origin xyz="-0.85 -0.16 -0.2" rpy="-1.5707963 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_054"/>
     </joint>
@@ -99,24 +101,25 @@
     <link name="apriltag36h11_146"/>
     <joint name="apriltag36h11_146_joint" type="fixed">
         <!-- <origin xyz="0.430 0.0 0.405" rpy="0.0 1.5707963 0.0"/> -->
-        <!-- Measured on the tank station 2026-10-21 (was 0.430 0.0 0.405, the SCN value). -->
-        <origin xyz="0.455 0.0 0.34" rpy="-1.5707963 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-12-08: 0.43 0.0 0.34; x kept at 0.45 (2026-10-21 value 0.455):
+             the 2026-10-22 tank bags (fused factor graph) put the tag face at x ~0.456 in both runs. -->
+        <origin xyz="0.45 0.0 0.34" rpy="-1.5707963 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_146"/>
     </joint>
 
     <link name="apriltag36h11_176"/>
     <joint name="apriltag36h11_176_joint" type="fixed">
-        <!-- Measured on the tank station 2026-12-07: centre 24 cm left (port) of dock_point (dock_point: x forward, y left); was y 0.25. -->
-        <origin xyz="0.0 0.24 -0.012" rpy="3.1415926 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-12-07/08: centre 24 cm left (port) of dock_point, 3 cm below it (dock_point: x forward, y left, z up); was 0.0 0.25 -0.012. -->
+        <origin xyz="0.0 0.24 -0.03" rpy="3.1415926 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_176"/>
     </joint>
 
     <link name="apriltag36h11_185"/>
     <joint name="apriltag36h11_185_joint" type="fixed">
-        <!-- Measured on the tank station 2026-12-07: centre 24 cm right (starboard) of dock_point (dock_point: x forward, y left); was y -0.25. -->
-        <origin xyz="0.0 -0.24 -0.012" rpy="3.1415926 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-12-07/08: centre 24 cm right (starboard) of dock_point, 3 cm below it (dock_point: x forward, y left, z up); was 0.0 -0.25 -0.012. -->
+        <origin xyz="0.0 -0.24 -0.03" rpy="3.1415926 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_185"/>
     </joint>
@@ -124,14 +127,16 @@
     <!-- 2 x tag36h11 (5 cm total, 4 cm black region) -->
     <link name="apriltag36h11_541"/>
     <joint name="apriltag36h11_541_joint" type="fixed">
-        <origin xyz="0.470 0.0 0.160" rpy="-1.5707963 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-12-08 (top small tag); was 0.470 0.0 0.160. -->
+        <origin xyz="0.50 0.0 0.135" rpy="-1.5707963 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_541"/>
     </joint>
 
     <link name="apriltag36h11_558"/>
     <joint name="apriltag36h11_558_joint" type="fixed">
-        <origin xyz="0.470 0.0 0.095" rpy="-1.5707963 0.0 -1.5707963"/>
+        <!-- Measured on the tank station 2026-12-08 (bottom small tag); was 0.470 0.0 0.095. -->
+        <origin xyz="0.50 0.0 0.075" rpy="-1.5707963 0.0 -1.5707963"/>
         <parent link="dock_point"/>
         <child link="apriltag36h11_558"/>
     </joint>
